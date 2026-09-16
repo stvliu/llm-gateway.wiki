@@ -4,8 +4,8 @@
 
 ## 快速入口
 
-- [快速开始](quickstart)
-- [安装部署](deploy)
-- [开发者指南](developer/overview)
-- [API 参考：对话补全](api/chat-completions)
-- [常见问题](reference/faq)
+- [快速开始](快速开始/快速开始)
+- [安装部署](快速开始/安装部署)
+- [开发者指南](开发者指南/API%20概览)
+- [API 参考：对话补全](API参考/对话补全%20API)
+- [常见问题](参考/常见问题)
