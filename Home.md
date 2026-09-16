@@ -1,1 +1,2 @@
-Welcome to the llm-gateway wiki!
+企业级大模型网关 · 更合规、更安全、更智能、更易用
+OpenAI / Anthropic 双标准 API，统一接入 50+ 主流大模型，智能路由、语义缓存、全链路可观测。
